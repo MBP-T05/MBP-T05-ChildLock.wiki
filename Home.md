@@ -4,6 +4,8 @@
 - [[System_Benchmark_and_Analysis]]
 - [[GitHub_Feature_Research]]
 
+## 2주차 과제
+
 ## 1주차 개인 공간
 
 - [김도균‐GitHub 기능 조사](https://github.com/MBP-T05/MBP-T05-ChildLock/wiki/%EA%B9%80%EB%8F%84%EA%B7%A0%E2%80%90GitHub-%EA%B8%B0%EB%8A%A5-%EC%A1%B0%EC%82%AC)
@@ -17,3 +19,5 @@
 - [이승욱‐전자식 차일드 락 분석](https://github.com/MBP-T05/MBP-T05-ChildLock/wiki/%EC%9D%B4%EC%8A%B9%EC%9A%B1%E2%80%90%EC%A0%84%EC%9E%90%EC%8B%9D-%EC%B0%A8%EC%9D%BC%EB%93%9C-%EB%9D%BD-%EB%B6%84%EC%84%9D)
 - [이한결_깃허브 기능 조사](https://github.com/MBP-T05/MBP-T05-ChildLock/wiki/%EC%9D%B4%ED%95%9C%EA%B2%B0_%EA%B9%83%ED%97%88%EB%B8%8C-%EA%B8%B0%EB%8A%A5-%EC%A1%B0%EC%82%AC)
 - [이한결_시스템 벤치마킹과 분석](https://github.com/MBP-T05/MBP-T05-ChildLock/wiki/%EC%9D%B4%ED%95%9C%EA%B2%B0_%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%B2%A4%EC%B9%98%EB%A7%88%ED%82%B9%EA%B3%BC-%EB%B6%84%EC%84%9D)
+
+## 2주차 개인 공간
