@@ -5,7 +5,7 @@
 - [[GitHub_Feature_Research]]
 
 ## 2주차 과제
--[[SwRW_Software Requirement Specification]]
+- [[SwRW_Software Requirement Specification]]
 
 ## 1주차 개인 공간
 
