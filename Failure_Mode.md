@@ -1,4 +1,4 @@
-### Failure_Mode(고장모드) 식별 및 대응 방안 분
+### Failure_Mode(고장모드) 식별 및 대응 방안 분석
 
 ### 🚨 위험 상황 (Hazardous Situation) 정의
 
