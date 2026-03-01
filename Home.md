@@ -8,4 +8,5 @@
 - [[SwRW_Software Requirement Specification]]
 
 ## 4주차 과제
+-[[failure mode]]
 
