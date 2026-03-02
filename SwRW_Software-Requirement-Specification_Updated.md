@@ -114,33 +114,29 @@
 <div align="center">
 
 ### 3.1 운전자 차일드 락 전자식 ON/OFF 제어
-![Sequence UC1](https://github.com/MBP-T05/MBP-T05-ChildLock/blob/docs/childlock-uml-modeling-1/doc/uml_diagram/sequence/sequence_uc1.png?raw=true)
-
+<img width="903" height="1322" alt="image" src="https://github.com/user-attachments/assets/01a8d6ef-cca1-40cc-9d49-96c23dbe9977" />
 <br>
 
 ### 3.2 차량 출발 시 자동 차일드 락 활성화
-![Sequence UC2](https://github.com/MBP-T05/MBP-T05-ChildLock/blob/docs/childlock-uml-modeling-1/doc/uml_diagram/sequence/sequence_uc2.png?raw=true)
+<img width="884" height="1157" alt="image" src="https://github.com/user-attachments/assets/b3cb6a95-5516-4f6e-a7e5-0795b4b8a9ff" />
 
 <br>
 
 ### 3.3 사고 발생 시 차일드 락 자동 해제
-![Sequence UC3](https://github.com/MBP-T05/MBP-T05-ChildLock/blob/docs/childlock-uml-modeling-1/doc/uml_diagram/sequence/sequence_uc3.png?raw=true)
-
+<img width="794" height="1411" alt="image" src="https://github.com/user-attachments/assets/d6363c70-ed0b-40ab-a309-befff5f8320b" />
 <br>
 
 ### 3.4 뒷좌석 내부 문 열기 시도 차단
-![Sequence UC4](https://github.com/MBP-T05/MBP-T05-ChildLock/blob/docs/childlock-uml-modeling-1/doc/uml_diagram/sequence/sequence_uc4.png?raw=true)
-
+<img width="822" height="1201" alt="image" src="https://github.com/user-attachments/assets/c9738bdf-8a98-4e92-a12a-97a1d4806139" />
 <br>
 
 ### 3.5 후방 위험 접근 시 자동 활성화 및 경고
-![Sequence UC5](https://github.com/MBP-T05/MBP-T05-ChildLock/blob/docs/childlock-uml-modeling-1/doc/uml_diagram/sequence/sequence_uc5.png?raw=true)
+<img width="721" height="1143" alt="image" src="https://github.com/user-attachments/assets/230da794-68d0-44d1-aeab-ca58ca1ee117" />
 
 <br>
 
 ### 3.6 뒷좌석 점유 및 출발 시 알림
-![Sequence UC6](https://github.com/MBP-T05/MBP-T05-ChildLock/blob/docs/childlock-uml-modeling-1/doc/uml_diagram/sequence/sequence_uc6.png?raw=true)
-
+<img width="699" height="1081" alt="image" src="https://github.com/user-attachments/assets/0c132338-ef0d-43b1-af1c-ee0af924d2f5" />
 <br>
 
 ### 3.7 도착 후 시동 OFF 시 상태 알림
