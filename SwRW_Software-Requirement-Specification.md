@@ -5,12 +5,12 @@
 <div align="center">
 
 ### Normal Operation
-![Use Case Normal](https://github.com/MBP-T05/MBP-T05-ChildLock/blob/docs/childlock-uml-modeling-1/doc/uml_diagram/usecase/usecase_normal.png?raw=true)
+![Use Case Normal](https://github.com/MBP-T05/MBP-T05-ChildLock/blob/childlock-Failure-Mode-modeling/diagram/usecase/Use%20Case_normal.png?raw=true)
 
 <br>
 
 ### Emergency Operation
-![Use Case Emergency](https://github.com/MBP-T05/MBP-T05-ChildLock/blob/docs/childlock-uml-modeling-1/doc/uml_diagram/usecase/usecase_emergency.png?raw=true)
+![Use Case Emergency](https://github.com/MBP-T05/MBP-T05-ChildLock/blob/childlock-Failure-Mode-modeling/diagram/usecase/Use%20Case_emergency.png?raw=true)
 
 </div>
 
