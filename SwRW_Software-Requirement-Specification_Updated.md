@@ -140,8 +140,7 @@
 <br>
 
 ### 3.7 도착 후 시동 OFF 시 상태 알림
-<img width="566" height="1053" alt="image" src="https://github.com/user-attachments/assets/96fa005e-48d9-47be-8b9e-ca7fd0230a5f" />
-
+<img width="570" height="839" alt="image" src="https://github.com/user-attachments/assets/29457caa-a620-4f8f-a262-8c5ee58217cd" />
 </div>
 
 ---
