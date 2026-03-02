@@ -154,6 +154,6 @@
 
 <div align="center">
 
-![State Diagram](https://github.com/MBP-T05/MBP-T05-ChildLock/blob/docs/childlock-uml-modeling-1/doc/uml_diagram/state/childlock_state.png?raw=true)
+<img width="1470" height="734" alt="image" src="https://github.com/user-attachments/assets/167fd81c-7740-4e16-96f7-1fe8c3b4511f" />
 
 </div>
