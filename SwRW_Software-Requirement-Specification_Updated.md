@@ -140,7 +140,7 @@
 <br>
 
 ### 3.7 도착 후 시동 OFF 시 상태 알림
-![Sequence UC7](https://github.com/MBP-T05/MBP-T05-ChildLock/blob/docs/childlock-uml-modeling-1/doc/uml_diagram/sequence/sequence_uc7.png?raw=true)
+<img width="566" height="1053" alt="image" src="https://github.com/user-attachments/assets/96fa005e-48d9-47be-8b9e-ca7fd0230a5f" />
 
 </div>
 
