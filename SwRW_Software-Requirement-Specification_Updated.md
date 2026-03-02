@@ -153,7 +153,5 @@
 ## 4. 🚦 상태 다이어그램 (State Diagram)
 
 <div align="center">
-
-<img width="1470" height="734" alt="image" src="https://github.com/user-attachments/assets/167fd81c-7740-4e16-96f7-1fe8c3b4511f" />
-
+<img width="1033" height="602" alt="image" src="https://github.com/user-attachments/assets/55dcdc53-d5d8-4687-9c31-41c87a17a2d3" />
 </div>
