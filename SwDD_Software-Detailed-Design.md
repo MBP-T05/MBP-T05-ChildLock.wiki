@@ -158,7 +158,7 @@
 | `HMI_WATCHDOG_FALLBACK` | HMI 응답 지연/실패 | 대체 채널 경고 시도 또는 로그 저장 후 종료 |
 
 #### 5.2.4 Flow Chart (하차 안전 보조)
-1[Fg-02](https://github.com/MBP-T05/MBP-T05-ChildLock/blob/docs/childlock-uml-modeling-1/doc/uml_diagram/flow_chart/FG-02_exit_safety.png?raw=true)
+![Fg-02](https://github.com/MBP-T05/MBP-T05-ChildLock/blob/docs/childlock-uml-modeling-1/doc/uml_diagram/flow_chart/FG-02_exit_safety.png?raw=true)
 
 ---
 
