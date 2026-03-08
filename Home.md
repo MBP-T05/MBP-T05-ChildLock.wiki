@@ -11,5 +11,6 @@
 - [[Failure_Mode]]
 
 ## 5주차 과제
+-[[SwDD_Software Detailed Design]]
 
 
