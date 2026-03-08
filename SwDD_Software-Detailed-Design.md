@@ -71,7 +71,8 @@
 ### 5.1 FG-01 도어 잠금/해제 제어
 
 #### 5.1.1 주요 입력 / 출력
-**Input:** * `SwitchInput`
+**Input:**
+* `SwitchInput`
 * `VehicleSpeed`
 * `CrashSignal`
 * `RearDoorInnerHandleEvent`
@@ -79,7 +80,8 @@
 * `DoorECUAck`
 * `CurrentCLState`
 
-**Output:** * `ChildLockCommand`
+**Output:** 
+* `ChildLockCommand`
 * `OpenRequestBlock`
 * `HMIOutput`
 * `EventLog`
@@ -106,103 +108,15 @@
 | `STATE_RESTORE` | IGN 리셋 또는 재부팅 | NVM에서 직전 상태 복구 후 Door ECU와 재동기화 |
 
 #### 5.1.4 Flow Chart (도어 잠금/해제 제어)
-*(아래 코드를 복사하여 draw.io -> 배열 -> 삽입 -> 고급 -> PlantUML 에 붙여넣으세요)*
 
-```plantuml
-@startuml
-title FG-01 Door Lock / Unlock Control Flow
-skinparam activityShape octagon
-start
-
-:입력 수집 (SwitchInput, VehicleSpeed,\nCrashSignal, RearDoorInnerHandleEvent);
-
-if (D1: CrashSignal 유효?) then (Yes)
-  :TargetCLState = OFF\n(Reason = EmergencyUnlock);
-  :Door ECU 해제 명령 전송;
-  if (D9: ACK 수신?) then (Yes)
-    :비상 해제 HMI 표시;
-    :이벤트 로그 기록;
-  else (No)
-    :최대 N회 재전송;
-    if (재전송 성공?) then (Yes)
-      :비상 해제 HMI 표시;
-      :이벤트 로그 기록;
-    else (No)
-      :Critical DTC 저장\n(Emergency flag 유지);
-    endif
-  endif
-  stop
-else (No)
-  if (D2: VehicleSpeed 유효?) then (No)
-    #FFCCCC::SAFE_LOCKED 진입;
-    :CL ON 상태 유지;
-    :속도 신호 오류 표시;
-    :로그 / DTC 저장;
-    stop
-  else (Yes)
-    if (D3: SwitchInput 이벤트 발생?) then (Yes)
-      if (D4: Request == OFF?) then (Yes)
-        if (D5: VehicleSpeed <= 3km/h?) then (Yes)
-          :TargetCLState = OFF;
-        else (No)
-          :해제 요청 차단;
-          :"주행 중 해제 불가" HMI 표시;
-          :차단 로그 저장;
-          stop
-        endif
-      else (No)
-        :TargetCLState = ON;
-      endif
-      
-      :Door ECU 명령 전송;
-      if (D9: ACK 수신?) then (Yes)
-        :상태 갱신 및 HMI 표시;
-        :이벤트 로그 기록;
-      else (No)
-        :최대 N회 재전송;
-        if (재전송 성공?) then (Yes)
-          :상태 갱신 및 HMI 표시;
-          :이벤트 로그 기록;
-        else (No)
-          :이전 상태 유지;
-          :통신 오류 HMI 표시;
-          :DTC 저장;
-        endif
-      endif
-      stop
-
-    else (No)
-      if (D6: VehicleSpeed > AutoLockThreshold?) then (Yes)
-        :TargetCLState = ON;
-        :자동 잠금 수행 (Door ECU 전송);
-        stop
-      else (No)
-        if (D7: RearDoorInnerHandleEvent 발생?) then (Yes)
-          if (D8: CurrentCLState == ON?) then (Yes)
-            :내부 개방 시도 차단;
-            :필요 시 운전자 알림;
-            :차단 로그 기록;
-          else (No)
-            :개방 허용;
-            :개방 로그 기록;
-          endif
-          stop
-        else (No)
-          stop
-        endif
-      endif
-    endif
-  endif
-endif
-@enduml
-```
 
 ---
 
 ### 5.2 FG-02 하차 안전 보조
 
 #### 5.2.1 주요 입력 / 출력
-**Input:** * `RearObjectDistance`
+**Input:** 
+* `RearObjectDistance`
 * `RearObjectRelSpeed`
 * `SensorHealth`
 * `SensorConfidence`
@@ -213,7 +127,8 @@ endif
 * `HMIHealth`
 * `ActiveHMIAlert`
 
-**Output:** * `TargetCLState`
+**Output:** 
+* `TargetCLState`
 * `WarningMessageId`
 * `WarningSound`
 * `AlertMessageId`
@@ -242,70 +157,6 @@ endif
 | `HMI_WATCHDOG_FALLBACK` | HMI 응답 지연/실패 | 대체 채널 경고 시도 또는 로그 저장 후 종료 |
 
 #### 5.2.4 Flow Chart (하차 안전 보조)
-*(아래 코드를 복사하여 draw.io -> 배열 -> 삽입 -> 고급 -> PlantUML 에 붙여넣으세요)*
-
-```plantuml
-@startuml
-title FG-02 Exit Safety Assist Flow
-skinparam activityShape octagon
-start
-
-:입력 수집 (RearSensor, RearSeatOccupancy,\nIgnitionState, DepartureEvent, CurrentCLState);
-
-if (D1: Rear sensor valid?) then (No)
-  #FFCCCC::SAFE_LOCKED 진입;
-  :CL ON 상태 유지;
-  :"후방 센서 오류" HMI 표시;
-  :로그 / DTC 저장;
-  stop
-else (Yes)
-  if (D2: RiskHigh? (거리+상대속도+지속시간)) then (Yes)
-    if (D3: CurrentCLState == OFF?) then (Yes)
-      :TargetCLState = ON;
-      :Door ECU 명령 전송;
-    else (No)
-      :현재 CL ON 상태 유지;
-    endif
-    :운전자 경고음 / 메시지 출력;
-    :자동 보호 이벤트 로그 기록;
-    stop
-  else (No)
-    if (D4: DepartureEvent 발생?) then (Yes)
-      if (D5: RearSeatOccupancy == TRUE?) then (Yes)
-        if (D3: CurrentCLState == OFF?) then (Yes)
-          :권장 알림 1회 표시\n"차일드락을 켜세요";
-          :권장 알림 로그 기록;
-        else (No)
-          :상태 알림 1회 표시\n"차일드락 ON";
-          :상태 알림 로그 기록;
-        endif
-      else (No)
-        :알림 생략 또는 요약 메시지 표시;
-        :로그 기록;
-      endif
-      stop
-    else (No)
-      if (D6: IgnitionOffEvent 발생?) then (Yes)
-        if (D7: CurrentCLState == ON?) then (Yes)
-          if (D8: HighPriorityHMIAlert 존재?) then (Yes)
-            :HMI 우선순위 제어\n(타 위험 경고 우선 수신);
-          else (No)
-            :시동 OFF 상태 요약 메시지\n1회 표시;
-          endif
-          :이벤트 로그 기록;
-          stop
-        else (No)
-          :알림 생략 로그;
-          stop
-        endif
-      else (No)
-        stop
-      endif
-    endif
-  endif
-endif
-@enduml
-```
 
 ---
 
