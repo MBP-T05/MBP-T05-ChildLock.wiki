@@ -108,6 +108,7 @@
 | `STATE_RESTORE` | IGN 리셋 또는 재부팅 | NVM에서 직전 상태 복구 후 Door ECU와 재동기화 |
 
 #### 5.1.4 Flow Chart (도어 잠금/해제 제어)
+<img width="7844" height="4348" alt="image1" src="https://github.com/user-attachments/assets/63ae72d0-ea93-4c36-9caf-ba1c26a732c2" />
 
 
 ---
@@ -157,6 +158,7 @@
 | `HMI_WATCHDOG_FALLBACK` | HMI 응답 지연/실패 | 대체 채널 경고 시도 또는 로그 저장 후 종료 |
 
 #### 5.2.4 Flow Chart (하차 안전 보조)
+<img width="7352" height="2656" alt="image2" src="https://github.com/user-attachments/assets/e78a931f-4359-4cc8-af5c-4bbf050a25df" />
 
 ---
 
