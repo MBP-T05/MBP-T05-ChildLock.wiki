@@ -52,7 +52,9 @@ bool canUnlockChildLock(uint8_t vehicleSpeed_kmh, bool isBrakePressed);
 ```
 
 **Annotation Example (For updates and maintenance):**
-Use annotations to specify implementation versions, requirement/design references, warnings, and pending tasks.
+ * File/Function Annotations: Each file and function must include annotations specifying the name, description, inputs, and outputs.
+ * AI Implementation Traceability: Use annotations to specify the implementation date, AI model name, and model version (e.g., Gemini 3 Flash).
+
 ```cpp
 /**
  * @brief Updates the Child Lock status based on user input.
@@ -83,6 +85,8 @@ When outputting code or explaining results, AI must summarize:
   - [ ] MISRA compliant (No dynamic memory)?
   - [ ] Coverage requirements met (MC/DC considered)?
   - [ ] Doxygen applied with traceability tags?
+  - [ ] Comment Density: 20% or higher (Total Comments / Total Lines of Code)?
+  - [ ] Line Coverage: 80% or higher?
 
 ## 8. Reference Hierarchy
 1. `AGENTS.md` (This file)
