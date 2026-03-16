@@ -7,6 +7,12 @@
 
 ---
 
+## 🧪 테스트 및 검증 (Test)
+- ### [[🧪 기능 테스트 케이스|ReqTest]]
+- ### [[📊 시스템 테스트 케이스|System_Test_Cases]]
+
+---
+
 ## 🔍 개별 연구 및 분석 (Research)
 <details>
 <summary><b>학습 및 분석 문서 (클릭하여 확장)</b></summary>
