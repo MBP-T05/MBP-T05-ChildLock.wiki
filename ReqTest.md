@@ -24,6 +24,9 @@ SRS 요구사항(UC-1 ~ UC-7)과 ISO 26262/ASPICE 표준을 준수하여 설계�
 | TC-UC6-001 | UC-6 | 승객 점유 시 알림 | Equivalence Partitioning | Medium |
 | TC-UC7-001 | UC-7 | 시동 OFF 시 상태 알림 | State Transition | Low |
 
+> [!NOTE]
+> **AI 확장 범위**: 본 테스트 케이스 세트는 기본 요구사항 외에도 AI(Gemini 2.0 Flash)의 분석을 통해 채터링 디바운싱, 통신 오류 재시도, 센서 고장 주입(Fault Injection) 등 차량용 SW의 안전성과 신뢰성을 확보하기 위한 시나리오를 포함하고 있습니다. 상세 항목은 `[AI 의견]` 태그로 표시되었습니다.
+
 ---
 
 ## 📊 상세 결과
