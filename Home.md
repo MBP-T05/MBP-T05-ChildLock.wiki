@@ -1,16 +1,19 @@
-# 📘 MBP-T05-ChildLock Wiki
+# 📘 MBP-T05-ChildLock Wiki 포트폴리오
 
-## 1주차 과제
-- [[System_Benchmark_and_Analysis]]
-- [[GitHub_Feature_Research]]
+전자식 차일드 락 시스템 개발 프로젝트의 모든 문서화 자료를 담고 있는 위키입니다. 하단 및 사이드바의 링크를 통해 상세 정보를 확인하실 수 있습니다.
 
-## 2주차 과제
-- [[SwRW_Software Requirement Specification]]
+## 📌 주요 개발 문서 (Core)
+* **요구사항 정의**: [[📜 소프트웨어 요구사항 명세서 (SRS)|SwRW]]
+* **상세 설계**: [[📘 소프트웨어 상세 설계서 (SwDD)|SwDD]]
+* **안전 분석**: [[🚨 고장 모드 분석 및 대응 (Failure Mode)|Failure_Mode]]
+* **개발 가이드**: [[🤖 AI 및 개발 가이드라인 (AGENTS)|AGENTS]]
 
-## 4주차 과제
-- [[Failure_Mode]]
+---
 
-## 5주차 과제
-- [[SwDD_Software Detailed Design]]
+## 🔍 프로젝트 진행 및 연구 (Research)
+각 팀원이 수행한 기술조사 및 분석 자료는 사이드바의 **Research** 항목에서 확인하실 수 있습니다.
 
-
+### 주요 연구 주제:
+- 차량용 임베디드 시스템 벤치마킹
+- 깃허브 협업 도구 및 기능 조사
+- 차일드 락 시스템 유스케이스 분석
